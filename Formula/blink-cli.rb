@@ -5,21 +5,21 @@
 class BlinkCli < Formula
   desc "A CLI for Blink, the self-hosted, end-to-end encrypted secret sharing service"
   homepage "https://github.com/MALTOisHERE/blink-cli"
-  version "0.1.8"
-  license "MIT"
+  version "0.1.9"
+  license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.8/blink-cli_0.1.8_darwin_amd64.tar.gz"
-      sha256 "ca61a6fb4bcd34596f0ec58f0af427b618a6db1e2a2d7f51142bdb5f02910cb4"
+      url "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.9/blink-cli_0.1.9_darwin_amd64.tar.gz"
+      sha256 "697bd23e029f8b1e1240a0c754f4a3f6f5e5a0dad4d6128170e0020fcc97032a"
 
       define_method(:install) do
         bin.install "blink"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.8/blink-cli_0.1.8_darwin_arm64.tar.gz"
-      sha256 "b815d28c377537ce1a9d055bb5bd6eb1cc2edb8baa2ba56fd3cf07fb4eb2e377"
+      url "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.9/blink-cli_0.1.9_darwin_arm64.tar.gz"
+      sha256 "37dfb392ba29faea983a96b86aa7df1a155a80cf94fd7985bf945a2bf64c4900"
 
       define_method(:install) do
         bin.install "blink"
@@ -29,15 +29,15 @@ class BlinkCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.8/blink-cli_0.1.8_linux_amd64.tar.gz"
-      sha256 "f651b5ffd885da2cba4782df298d16a7545c7d0f66bd1432471a5716662e96b2"
+      url "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.9/blink-cli_0.1.9_linux_amd64.tar.gz"
+      sha256 "535bc54e1041cf4e78dd8bb3693aa012472e479324e48d6af0b08fea33490bdd"
       define_method(:install) do
         bin.install "blink"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.8/blink-cli_0.1.8_linux_arm64.tar.gz"
-      sha256 "10c3c2d9a2262cf74ed53854dcca3ce919ef29d43a7b3fa54956539ee2e709ad"
+      url "https://github.com/MALTOisHERE/blink-cli/releases/download/v0.1.9/blink-cli_0.1.9_linux_arm64.tar.gz"
+      sha256 "a757754aa4df62efa65543533ce851d9ebba7c5305136d285a0c8892a7a0bbb5"
       define_method(:install) do
         bin.install "blink"
       end
